@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabVault — Engineering Syllabus C Programs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="LabVault Home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="dot dot-blue"></span>
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </span>
+        <span class="brand-name">LabVault</span>
+        <span class="brand-tag">DSA • C Lab</span>
+      </a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle Light and Dark Mode"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+          <span class="theme-label" id="theme-label">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="jump-bar" aria-label="Quick-jump to programs 1 through 12">
+      <div class="container jump-inner">
+        <div class="jump-group" role="group" aria-label="Part A Programs 1 to 6">
+          <span class="jump-group-label">Part A</span>
+          <div class="jump-buttons" id="jump-part-a"></div>
+        </div>
+        <div class="jump-divider" aria-hidden="true"></div>
+        <div class="jump-group" role="group" aria-label="Part B Programs 7 to 12">
+          <span class="jump-group-label">Part B</span>
+          <div class="jump-buttons" id="jump-part-b"></div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-banner">
+      <div class="intro-text">
+        <h1>Engineering Lab Programs</h1>
+        <p>
+          12 verified C laboratory programs organized by syllabus part. Jump to any program above, inspect sample I/O, and copy clean source code in one click.
+        </p>
+      </div>
+      <div class="intro-meta" aria-label="Program count summary">
+        <span class="meta-pill meta-part-a">Part A: 1–6</span>
+        <span class="meta-pill meta-part-b">Part B: 7–12</span>
+      </div>
+    </section>
+
+    <section id="part-a" class="part-section" aria-labelledby="part-a-heading">
+      <div class="part-header">
+        <span class="part-kicker">Part A</span>
+        <h2 id="part-a-heading">Core Data Structures &amp; Memory</h2>
+        <span class="part-range">Programs 1 – 6</span>
+      </div>
+      <div id="part-a-list" class="program-list"></div>
+    </section>
+
+    <section id="part-b" class="part-section" aria-labelledby="part-b-heading">
+      <div class="part-header">
+        <span class="part-kicker">Part B</span>
+        <h2 id="part-b-heading">Applications, Hashing, Trees &amp; Graphs</h2>
+        <span class="part-range">Programs 7 – 12</span>
+      </div>
+      <div id="part-b-list" class="program-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>LabVault</strong> — Single-page syllabus reference</span>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="programs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
